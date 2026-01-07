@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Brasil Otimizado -->
+    <title>NexIPTV | Melhores Listas IPTV e Canais de TV Online no Brasil</title>
+    <meta name="description" content="Assista à grade completa da TV fechada brasileira em 4K e Full HD. NexIPTV oferece a melhor estabilidade, canais de esportes, filmes e séries sem travamentos.">
+    <meta name="keywords" content="IPTV Brasil, lista IPTV paga, canais de TV online, assistir premiere online, nexiptv, tv por internet, servidor iptv estável">
+    <meta name="author" content="NexIPTV">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://nexiptv.com.br/">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Outfit', 'sans-serif'] },
+                    colors: {
+                        brand: {
+                            DEFAULT: '#22c55e', 
+                            dark: '#16a34a',
+                            glow: 'rgba(34, 197, 94, 0.3)'
+                        },
+                        dark: {
+                            bg: '#050505',      
+                            card: '#0A0A0A',    
+                            border: '#1A1A1A'   
+                        }
+                    },
+                    boxShadow: {
+                        'glow': '0 0 25px rgba(34, 197, 94, 0.2)',
+                    },
+                    screens: {
+                        'xs': '400px',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #050505; color: #e5e5e5; overflow-x: hidden; }
+        
+        /* Glass Effect Navigation */
+        .glass-nav { 
+            background: rgba(5, 5, 5, 0.85); 
+            backdrop-filter: blur(12px); 
+            -webkit-backdrop-filter: blur(12px); 
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        
+        /* Background Mesh Gradient */
+        .hero-mesh {
+            position: absolute; inset: 0;
+            background: radial-gradient(circle at 10% 20%, rgba(34, 197, 94, 0.1) 0%, transparent 40%),
+                        radial-gradient(circle at 90% 80%, rgba(34, 197, 94, 0.05) 0%, transparent 40%);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Mobile Menu Animation */
+        .menu-overlay { transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); clip-path: circle(0% at 100% 0%); }
+        .menu-overlay.active { clip-path: circle(150% at 100% 0%); }
+        
+        /* Hamburger Button Animation */
+        .hamburger-line { transition: all 0.3s ease; transform-origin: center; }
+        .active .line-1 { transform: translateY(7px) rotate(45deg); }
+        .active .line-2 { opacity: 0; transform: translateX(10px); }
+        .active .line-3 { transform: translateY(-7px) rotate(-45deg); }
+        
+        /* Partner Logos */
+        .streaming-logo { filter: grayscale(1) brightness(2.5); opacity: 0.7; transition: all 0.4s ease; max-height: 24px; pointer-events: none; }
+        .logo-item:hover .streaming-logo { filter: grayscale(0) brightness(1); opacity: 1; transform: scale(1.1); }
+        
+        /* Accordion */
+        .faq-item { border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease; }
+        .faq-item.active .faq-answer { max-height: 200px; padding-bottom: 1.5rem; }
+        .faq-item.active .faq-icon { transform: rotate(45deg); color: #22c55e; }
+        
+        /* Policy/Content Modal */
+        .policy-page { display: none; position: fixed; inset: 0; background: #050505; z-index: 200; overflow-y: auto; }
+        .policy-page.active { display: block; animation: fadeIn 0.3s ease-out; }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .close-btn-global {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+        }
+        .close-btn-global:hover {
+            background: rgba(34, 197, 94, 0.1);
+            color: #22c55e;
+            transform: scale(1.05);
+            border-color: rgba(34, 197, 94, 0.3);
+            box-shadow: 0 0 20px rgba(34, 197, 94, 0.15);
+        }
+        .close-btn-global i {
+            font-size: 1.2rem;
+            transition: transform 0.4s ease;
+        }
+        .close-btn-global:hover i {
+            transform: rotate(90deg);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand selection:text-black">
+
+    <header class="fixed top-0 w-full z-[100]">
+        <!-- Top Bar -->
+        <div class="bg-black/90 py-2 px-6 border-b border-white/5">
+            <div class="max-w-7xl mx-auto flex justify-between items-center text-[10px] md:text-xs font-semibold uppercase tracking-widest text-gray-500">
+                <div class="flex items-center gap-2">
+                    <span class="flex h-2 w-2 relative">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-brand"></span>
+                    </span>
+                    <span class="text-white">Servidores Online - Estabilidade Total</span>
+                </div>
+                <div>
+                    <a href="mailto:nexiptv.suporte@proton.me" class="hover:text-brand transition-colors lowercase font-medium tracking-normal">nexiptv.suporte@proton.me</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Nav -->
+        <nav class="glass-nav">
+            <div class="max-w-7xl mx-auto px-6 h-16 md:h-20 flex justify-between items-center">
+                <a href="#" class="flex items-center scale-90 md:scale-100 origin-left">
+                    <svg class="h-8 md:h-10 w-auto" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 10L35 25L20 40H10L25 25L10 10H20Z" fill="#22c55e" />
+                        <text x="45" y="36" fill="white" style="font-family: 'Outfit'; font-weight: 800; font-size: 34px; letter-spacing: -1px;">NEX</text>
+                        <text x="115" y="36" fill="#22c55e" style="font-family: 'Outfit'; font-weight: 800; font-size: 34px; letter-spacing: -1px;">IPTV</text>
+                    </svg>
+                </a>
+
+                <div class="flex items-center gap-3 md:gap-6">
+                    <a href="https://wa.me/558581348559" target="_blank" rel="noopener" class="flex items-center gap-2 text-[10px] md:text-xs font-black text-white bg-[#25D366]/10 border border-[#25D366]/30 px-3 md:px-6 py-2 md:py-2.5 rounded-full hover:bg-[#25D366] hover:text-black transition-all duration-300">
+                        <i class="fab fa-whatsapp text-sm md:text-base"></i> <span class="hidden xs:inline uppercase">Suporte WhatsApp</span> <span class="xs:hidden">SUPORTE</span>
+                    </a>
+                    <button id="menu-btn" class="flex flex-col gap-1.5 p-2 focus:outline-none group" aria-label="Abrir Menu">
+                        <span class="hamburger-line line-1 w-6 h-0.5 bg-white group-hover:bg-brand"></span>
+                        <span class="hamburger-line line-2 w-4 h-0.5 bg-white group-hover:bg-brand self-end"></span>
+                        <span class="hamburger-line line-3 w-6 h-0.5 bg-white group-hover:bg-brand"></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Full Screen Menu Overlay -->
+    <div id="menu-overlay" class="menu-overlay fixed inset-0 bg-dark-bg/98 backdrop-blur-2xl z-[90] flex flex-col items-center justify-center">
+        <div class="absolute top-8 right-8 md:top-12 md:right-12">
+            <button onclick="toggleMenu()" class="close-btn-global">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <nav class="flex flex-col gap-8 text-center">
+            <a href="#inicio" onclick="toggleMenu()" class="text-4xl md:text-6xl font-black hover:text-brand transition-all tracking-tighter uppercase text-white">Início</a>
+            <a href="#planos" onclick="toggleMenu()" class="text-4xl md:text-6xl font-black hover:text-brand transition-all tracking-tighter uppercase text-white">Preços</a>
+            <a href="#faq" onclick="toggleMenu()" class="text-4xl md:text-6xl font-black hover:text-brand transition-all tracking-tighter uppercase text-white">Dúvidas</a>
+            <a href="https://wa.me/558581348559" target="_blank" class="text-2xl md:text-3xl font-bold text-brand mt-8 border-b-2 border-brand/30 pb-2 hover:border-brand transition-all">Assinar Agora</a>
+        </nav>
+    </div>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="inicio" class="relative min-h-[100vh] flex items-center justify-center pt-32 pb-16 px-6 overflow-hidden">
+            <div class="hero-mesh"></div>
+            <div class="max-w-6xl mx-auto text-center relative z-10" data-aos="fade-up">
+                <div class="flex items-center justify-center gap-2 mb-8">
+                    <div class="flex -space-x-3">
+                        <img src="https://i.pravatar.cc/100?u=1" alt="User 1" class="w-8 h-8 rounded-full border-2 border-dark-bg">
+                        <img src="https://i.pravatar.cc/100?u=2" alt="User 2" class="w-8 h-8 rounded-full border-2 border-dark-bg">
+                        <img src="https://i.pravatar.cc/100?u=3" alt="User 3" class="w-8 h-8 rounded-full border-2 border-dark-bg">
+                    </div>
+                    <p class="text-[11px] font-bold text-gray-400 uppercase tracking-widest"><span class="text-white">+14.200</span> Clientes Ativos</p>
+                </div>
+
+                <h1 class="text-6xl md:text-9xl font-extrabold text-white mb-6 tracking-tighter leading-[0.9]">
+                    Toda a TV Fechada <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand via-white to-white/40">na sua mão.</span>
+                </h1>
+                <p class="text-gray-400 text-lg md:text-2xl max-w-3xl mx-auto mb-12 font-light leading-relaxed">
+                    Esqueça os travamentos e faturas abusivas. Tenha acesso ilimitado à grade completa brasileira com estabilidade absoluta em 4K e Full HD.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-20">
+                    <a href="https://wa.me/558581348559" target="_blank" class="w-full sm:w-auto px-12 py-6 bg-brand text-black font-extrabold rounded-2xl hover:scale-105 transition-all shadow-glow flex items-center justify-center gap-2 uppercase">
+                        Assinar Agora <i class="fas fa-chevron-right text-xs"></i>
+                    </a>
+                    <a href="https://wa.me/558581348559" target="_blank" class="w-full sm:w-auto px-12 py-6 bg-white/5 border border-white/10 text-white font-bold rounded-2xl hover:bg-white/10 transition-all uppercase">
+                        Teste Grátis
+                    </a>
+                </div>
+
+                <div class="pt-8 border-t border-white/5">
+                    <p class="text-[10px] text-gray-600 font-bold uppercase tracking-[0.4em] mb-8">Disponível em Todas as Plataformas</p>
+                    <div class="flex flex-wrap justify-center items-center gap-4 md:gap-8">
+                        <div class="logo-item"><img src="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" alt="Netflix" class="streaming-logo"></div>
+                        <div class="logo-item"><img src="https://upload.wikimedia.org/wikipedia/commons/1/11/Amazon_Prime_Video_logo.svg" alt="Prime Video" class="streaming-logo"></div>
+                        <div class="logo-item"><img src="https://upload.wikimedia.org/wikipedia/commons/c/ce/Max_logo.svg" alt="Max" class="streaming-logo"></div>
+                        <div class="logo-item"><img src="https://upload.wikimedia.org/wikipedia/commons/2/28/Apple_TV_Plus_Logo.svg" alt="Apple TV+" class="streaming-logo"></div>
+                        <div class="logo-item"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg" alt="Disney Plus" class="streaming-logo"></div>
+                        <div class="flex items-center">
+                            <button onclick="openPolicy('catalog')" class="flex items-center gap-2.5 group bg-white/5 border border-white/10 py-2 px-4 rounded-full hover:border-brand transition-all">
+                                <div class="w-5 h-5 rounded-full bg-brand/10 flex items-center justify-center text-brand group-hover:bg-brand group-hover:text-black transition-all">
+                                    <i class="fas fa-plus text-[8px]"></i>
+                                </div>
+                                <span class="text-[9px] font-black text-gray-400 uppercase tracking-widest group-hover:text-white transition-colors">VER GRADE</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plans Section -->
+        <section id="planos" class="py-24 px-6 bg-dark-card/20">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-4xl font-bold text-white mb-4">Planos Transparentes</h2>
+                    <p class="text-gray-500 max-w-xl mx-auto">Qualidade máxima em SD, HD e Full HD em todos os pacotes. Escolha o seu plano.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Plano Mensal -->
+                    <div class="bg-dark-card p-8 rounded-[2rem] border border-white/5 flex flex-col hover:border-white/10 transition-all" data-aos="fade-up">
+                        <h3 class="text-gray-400 text-xs font-bold uppercase tracking-widest mb-4">Plano Mensal</h3>
+                        <div class="text-4xl font-black text-white mb-2">R$ 25</div>
+                        <p class="text-[10px] text-gray-500 mb-8 uppercase">Acesso por 30 dias</p>
+                        
+                        <div class="flex-grow space-y-4 mb-10">
+                            <div class="flex items-center text-sm text-gray-300"><i class="fas fa-check-circle text-brand mr-3"></i> Canais Brasileiros (Todos)</div>
+                            <div class="flex items-center text-sm text-gray-300"><i class="fas fa-check-circle text-brand mr-3"></i> SD / HD / Full HD</div>
+                            <div class="flex items-center text-sm text-gray-300"><i class="fas fa-check-circle text-brand mr-3"></i> Guia de Programação (EPG)</div>
+                            <div class="flex items-center text-sm text-gray-300"><i class="fas fa-check-circle text-brand mr-3"></i> Suporte Prioritário</div>
+                            <div class="flex items-center text-sm text-gray-300"><i class="fas fa-check-circle text-brand mr-3"></i> 1 Dispositivo simultâneo</div>
+                        </div>
+
+                        <a href="https://wa.me/558581348559" target="_blank" class="block w-full py-4 text-center bg-white/5 text-white font-bold rounded-xl border border-white/10 hover:bg-white/10 transition-all uppercase text-xs tracking-widest">Contratar Agora</a>
+                    </div>
+
+                    <!-- Plano Trimestral -->
+                    <div class="bg-dark-card p-8 rounded-[2rem] border-2 border-brand relative shadow-glow flex flex-col transform md:-translate-y-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand text-black text-[9px] font-black px-4 py-1 rounded-full uppercase tracking-widest">Mais Popular</div>
+                        <h3 class="text-brand text-xs font-bold uppercase tracking-widest mb-4">Plano Trimestral</h3>
+                        <div class="text-4xl font-black text-white mb-2">R$ 70</div>
+                        <p class="text-[10px] text-brand font-bold mb-8 uppercase">Acesso por 90 dias</p>
+                        
+                        <div class="flex-grow space-y-4 mb-10">
+                            <div class="flex items-center text-sm text-white"><i class="fas fa-check-circle text-brand mr-3"></i> Canais Brasileiros (Todos)</div>
+                            <div class="flex items-center text-sm text-white"><i class="fas fa-check-circle text-brand mr-3"></i> SD / HD / Full HD</div>
+                            <div class="flex items-center text-sm text-white"><i class="fas fa-check-circle text-brand mr-3"></i> Tecnologia Anti-Freeze</div>
+                            <div class="flex items-center text-sm text-white"><i class="fas fa-check-circle text-brand mr-3"></i> Suporte Prioritário</div>
+                            <div class="flex items-center text-sm text-white"><i class="fas fa-check-circle text-brand mr-3"></i> 1 Dispositivo simultâneo</div>
+                        </div>
+
+                        <a href="https://wa.me/558581348559" target="_blank" class="block w-full py-4 text-center bg-brand text-black font-black rounded-xl hover:scale-105 transition-all uppercase text-xs tracking-widest shadow-lg">Contratar Agora</a>
+                    </div>
+
+                    <!-- Plano Anual -->
+                    <div class="bg-dark-card p-8 rounded-[2rem] border border-white/5 flex flex-col hover:border-white/10 transition-all" data-aos="fade-up" data-aos-delay="200">
+                        <h3 class="text-gray-400 text-xs font-bold uppercase tracking-widest mb-4">Plano Anual</h3>
+                        <div class="text-4xl font-black text-white mb-2">R$ 250</div>
+                        <p class="text-[10px] text-gray-500 mb-8 uppercase">Acesso por 365 dias</p>
+                        
+                        <div class="flex-grow space-y-4 mb-10">
+                            <div class="flex items-center text-sm text-gray-300"><i class="fas fa-check-circle text-brand mr-3"></i> Canais Brasileiros (Todos)</div>
+                            <div class="flex items-center text-sm text-gray-300"><i class="fas fa-check-circle text-brand mr-3"></i> SD / HD / Full HD</div>
+                            <div class="flex items-center text-sm text-gray-300"><i class="fas fa-check-circle text-brand mr-3"></i> Economia Máxima</div>
+                            <div class="flex items-center text-sm text-gray-300"><i class="fas fa-check-circle text-brand mr-3"></i> Suporte Prioritário</div>
+                            <div class="flex items-center text-sm text-gray-300"><i class="fas fa-check-circle text-brand mr-3"></i> 1 Dispositivo simultâneo</div>
+                        </div>
+
+                        <a href="https://wa.me/558581348559" target="_blank" class="block w-full py-4 text-center bg-white/5 text-white font-bold rounded-xl border border-white/10 hover:bg-white/10 transition-all uppercase text-xs tracking-widest">Contratar Agora</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-24 px-6">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h2 class="text-4xl font-bold text-white mb-4 tracking-tighter">Dúvidas Frequentes</h2>
+                    <p class="text-gray-500 uppercase text-[10px] font-bold tracking-[0.3em]">Tudo o que você precisa saber</p>
+                </div>
+
+                <div class="space-y-2" data-aos="fade-up">
+                    <div class="faq-item group cursor-pointer" onclick="toggleFaq(this)">
+                        <div class="flex justify-between items-center py-6">
+                            <h3 class="text-white font-semibold text-lg group-hover:text-brand transition-colors">Preciso de antena para usar?</h3>
+                            <i class="fas fa-plus faq-icon transition-transform duration-300 text-gray-600"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="text-gray-500 leading-relaxed">Não. O nosso sistema funciona 100% via internet. Só precisa de uma conexão estável e um dispositivo compatível (Smart TV, Celular, TV Box ou PC).</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item group cursor-pointer" onclick="toggleFaq(this)">
+                        <div class="flex justify-between items-center py-6">
+                            <h3 class="text-white font-semibold text-lg group-hover:text-brand transition-colors">Qual a qualidade dos canais?</h3>
+                            <i class="fas fa-plus faq-icon transition-transform duration-300 text-gray-600"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="text-gray-500 leading-relaxed">Oferecemos todos os canais da TV fechada brasileira em três qualidades: SD, HD e Full HD (FHD). Isso permite que assista com qualidade máxima ou ajuste para poupar dados se a sua conexão estiver lenta.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item group cursor-pointer" onclick="toggleFaq(this)">
+                        <div class="flex justify-between items-center py-6">
+                            <h3 class="text-white font-semibold text-lg group-hover:text-brand transition-colors">O sinal para muito?</h3>
+                            <i class="fas fa-plus faq-icon transition-transform duration-300 text-gray-600"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="text-gray-500 leading-relaxed">Trabalhamos com servidores de última geração com tecnologia Anti-Freeze. Com uma internet mínima de 15mb, assistirá sem interrupções em Full HD.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item group cursor-pointer" onclick="toggleFaq(this)">
+                        <div class="flex justify-between items-center py-6">
+                            <h3 class="text-white font-semibold text-lg group-hover:text-brand transition-colors">Como recebo o meu acesso?</h3>
+                            <i class="fas fa-plus faq-icon transition-transform duration-300 text-gray-600"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="text-gray-500 leading-relaxed">Após a confirmação do pagamento, os seus dados de acesso e instruções de instalação são enviados imediatamente via WhatsApp.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-black py-20 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col items-center">
+            <svg class="h-8 w-auto mb-10" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 10L35 25L20 40H10L25 25L10 10H20Z" fill="#22c55e" />
+                <text x="45" y="36" fill="white" style="font-family: 'Outfit'; font-weight: 800; font-size: 34px;">NEX</text>
+                <text x="115" y="36" fill="#22c55e" style="font-family: 'Outfit'; font-weight: 800; font-size: 34px;">IPTV</text>
+            </svg>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 w-full max-w-4xl mb-16 border-b border-white/5 pb-12">
+                <div class="text-center md:text-left">
+                    <p class="text-[10px] font-bold text-gray-600 uppercase tracking-widest mb-4">Pague com Segurança</p>
+                    <div class="flex justify-center md:justify-start items-center gap-6 opacity-40 hover:opacity-100 transition-opacity">
+                        <i class="fab fa-pix text-2xl" title="Pix"></i>
+                        <i class="fab fa-cc-mastercard text-2xl"></i>
+                        <i class="fab fa-cc-visa text-2xl"></i>
+                    </div>
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-[10px] font-bold text-gray-600 uppercase tracking-widest mb-4">Site Protegido</p>
+                    <div class="flex justify-center md:justify-end items-center gap-2 text-brand">
+                        <i class="fas fa-shield-alt"></i>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-white">SSL 256-bit</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-x-12 gap-y-6 mb-12 text-[10px] font-bold uppercase tracking-widest text-gray-500">
+                <button onclick="openPolicy('privacy')" class="hover:text-white transition-colors">Privacidade</button>
+                <button onclick="openPolicy('dmca')" class="hover:text-white transition-colors">Termos & DMCA</button>
+                <button onclick="openPolicy('catalog')" class="hover:text-white transition-colors">Grade Completa</button>
+            </div>
+            
+            <p class="text-[9px] text-gray-800 font-bold uppercase tracking-[0.4em]">© 2024 NEXIPTV. TODOS OS DIREITOS RESERVADOS.</p>
+        </div>
+    </footer>
+
+    <!-- Overlay de Conteúdo / Políticas -->
+    <div id="policy-page" class="policy-page">
+        <div class="max-w-4xl mx-auto px-6 py-12 md:py-20 relative min-h-screen flex flex-col">
+            <!-- Header da Overlay com Logo Padronizada -->
+            <div class="flex justify-between items-center mb-10 md:mb-16">
+                <a href="#" onclick="closePolicy()" class="flex items-center scale-90 md:scale-110 origin-left">
+                    <svg class="h-8 md:h-10 w-auto" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 10L35 25L20 40H10L25 25L10 10H20Z" fill="#22c55e" />
+                        <text x="45" y="36" fill="white" style="font-family: 'Outfit'; font-weight: 800; font-size: 34px; letter-spacing: -1px;">NEX</text>
+                        <text x="115" y="36" fill="#22c55e" style="font-family: 'Outfit'; font-weight: 800; font-size: 34px; letter-spacing: -1px;">IPTV</text>
+                    </svg>
+                </a>
+                <button onclick="closePolicy()" class="close-btn-global">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <!-- Título da Seção -->
+            <div class="mb-8 md:mb-12">
+                <h2 id="policy-title" class="text-4xl md:text-7xl font-black text-white uppercase tracking-tighter leading-tight"></h2>
+            </div>
+
+            <!-- Conteúdo Dinâmico -->
+            <div id="policy-content" class="text-gray-400 leading-relaxed text-sm md:text-lg flex-grow"></div>
+            
+            <!-- Rodapé da Overlay com Espaçamento Seguro -->
+            <div class="mt-24 pb-24 md:pb-16 pt-10 border-t border-white/5 flex flex-col items-center gap-6">
+                 <button onclick="closePolicy()" class="group flex flex-col items-center gap-3">
+                     <div class="w-14 h-14 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white group-hover:bg-brand group-hover:text-black transition-all">
+                        <i class="fas fa-arrow-left text-base"></i>
+                     </div>
+                     <span class="text-[10px] font-black text-gray-500 group-hover:text-white transition-all uppercase tracking-[0.4em]">Voltar para o Site</span>
+                 </button>
+                 <p class="text-[8px] text-gray-800 font-bold uppercase tracking-[0.5em]">NexIPTV Secure Environment</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Init Animate on Scroll
+        AOS.init({ duration: 800, once: true });
+        
+        const menuBtn = document.getElementById('menu-btn');
+        const menuOverlay = document.getElementById('menu-overlay');
+        const policyPage = document.getElementById('policy-page');
+        const policyContent = document.getElementById('policy-content');
+        const policyTitle = document.getElementById('policy-title');
+
+        // Toggle Mobile Menu
+        function toggleMenu() {
+            menuBtn.classList.toggle('active');
+            menuOverlay.classList.toggle('active');
+            document.body.style.overflow = menuOverlay.classList.contains('active') ? 'hidden' : 'auto';
+        }
+
+        // Accordion Logic
+        function toggleFaq(element) {
+            const isActive = element.classList.contains('active');
+            document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('active'));
+            if (!isActive) element.classList.add('active');
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+
+        // Content Data
+        const pages = {
+            catalog: {
+                title: "Grade Completa",
+                content: `
+                <div class="space-y-12">
+                    <div class="bg-brand/5 border border-brand/10 p-8 rounded-3xl mb-8">
+                        <p class="text-gray-400 text-sm md:text-lg leading-relaxed font-light">
+                            Nossa tecnologia de streaming unifica o melhor da TV linear com o poder do conteúdo on-demand.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="bg-dark-card p-8 rounded-[2rem] border border-white/5">
+                            <h4 class="text-white text-xs font-black uppercase tracking-widest mb-6 text-brand">Esportes Ao Vivo</h4>
+                            <ul class="text-sm space-y-4 text-gray-500">
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span>Premiere (Todos os Jogos)</span><i class="fas fa-check text-brand text-[10px]"></i></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span>ESPN / Disney Sports</span><i class="fas fa-check text-brand text-[10px]"></i></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span>SporTV 1, 2 e 3</span><i class="fas fa-check text-brand text-[10px]"></i></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span>Combate & UFC TV</span><i class="fas fa-check text-brand text-[10px]"></i></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span>TNT / Space Sports</span><i class="fas fa-check text-brand text-[10px]"></i></li>
+                            </ul>
+                        </div>
+                        <div class="bg-dark-card p-8 rounded-[2rem] border border-white/5">
+                            <h4 class="text-white text-xs font-black uppercase tracking-widest mb-6 text-brand">Streaming & VOD</h4>
+                            <ul class="text-sm space-y-4 text-gray-500">
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span>Netflix Originals</span><i class="fas fa-check text-brand text-[10px]"></i></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span>Séries Disney+ & Star+</span><i class="fas fa-check text-brand text-[10px]"></i></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span>Filmes Max / HBO</span><i class="fas fa-check text-brand text-[10px]"></i></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span>Prime Video & Apple TV</span><i class="fas fa-check text-brand text-[10px]"></i></li>
+                                <li class="flex justify-between border-b border-white/5 pb-2"><span>Globoplay + Canais</span><i class="fas fa-check text-brand text-[10px]"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>`
+            },
+            privacy: {
+                title: "Privacidade",
+                content: `
+                <div class="space-y-10">
+                    <p class="text-xl md:text-2xl text-white/90 font-light tracking-tight">Privacidade não é opcional, é um direito.</p>
+                    <div class="grid gap-8">
+                        <div class="p-8 bg-white/5 rounded-[2rem] border border-white/5">
+                            <h4 class="text-brand text-xs font-black uppercase tracking-widest mb-4">Zero Logs</h4>
+                            <p class="text-gray-500 text-sm md:text-base">Não monitoramos seu histórico de navegação ou consumo. O NexIPTV foi construído sobre uma arquitetura que prioriza o anonimato operacional.</p>
+                        </div>
+                        <div class="p-8 bg-white/5 rounded-[2rem] border border-white/5">
+                            <h4 class="text-brand text-xs font-black uppercase tracking-widest mb-4">Segurança de Dados</h4>
+                            <p class="text-gray-500 text-sm md:text-base">Suas informações de ativação são criptografadas e nunca compartilhadas com terceiros. Utilizamos os mais altos padrões de SSL para proteger cada acesso.</p>
+                        </div>
+                    </div>
+                </div>`
+            },
+            dmca: {
+                title: "Termos & DMCA",
+                content: `
+                <div class="space-y-10">
+                    <p class="text-xl md:text-2xl text-white/90 font-light tracking-tight">Termos de uso e conformidade de direitos autorais.</p>
+                    <div class="grid gap-8">
+                        <div class="p-8 bg-white/5 rounded-[2rem] border border-white/5">
+                            <h4 class="text-brand text-xs font-black uppercase tracking-widest mb-4">Responsabilidade Social</h4>
+                            <p class="text-gray-500 text-sm md:text-base">Nossa plataforma funciona como um indexador técnico. Não hospedamos, criamos ou transmitimos arquivos proprietários em nossos próprios servidores de armazenamento físico.</p>
+                        </div>
+                        <div class="p-8 bg-white/5 rounded-[2rem] border border-white/5">
+                            <h4 class="text-brand text-xs font-black uppercase tracking-widest mb-4">Política de Remoção</h4>
+                            <p class="text-gray-500 text-sm md:text-base">Se você é detentor de direitos e deseja reportar uma indexação indevida, utilize nosso suporte oficial. Respondemos a todas as solicitações legítimas num prazo de 48 horas úteis.</p>
+                        </div>
+                    </div>
+                </div>`
+            }
+        };
+
+        // Open Modal
+        function openPolicy(page) {
+            policyTitle.innerText = pages[page].title;
+            policyContent.innerHTML = pages[page].content;
+            policyPage.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            policyPage.scrollTo(0, 0);
+        }
+
+        // Close Modal
+        function closePolicy() {
+            policyPage.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+    </script>
+</body>
+</html>
+
